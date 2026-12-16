@@ -1,10 +1,10 @@
 # Tech Internships & New Grad Jobs (2026-2027)
 
-**467 open roles** for students and new grads in software engineering, machine learning & AI, data and product management. Updated automatically every day (last update: **2026-12-15 UTC**).
+**450 open roles** for students and new grads in software engineering, machine learning & AI, data and product management. Updated automatically every day (last update: **2026-12-16 UTC**).
 
 > **Score & tailor your resume for any role below with [ResuMax AI](https://resumax.ai/?src=github)** — free ATS check, then a version tailored to the job in one click.
 
-- Internships: **276**
+- Internships: **259**
 - New grad / entry level: **191**
 - Only roles posted in the last 60 days and checked open by the source in the last few days.
 - Every link opens the role on ResuMax with the original company posting and a one-click resume tailor.
@@ -13,23 +13,29 @@
 
 ## Contents
 
-- [Internships: Software Engineering](#internships-software-engineering) (159)
-- [Internships: Machine Learning & AI](#internships-machine-learning--ai) (88)
+- [Internships: Software Engineering](#internships-software-engineering) (163)
+- [Internships: Machine Learning & AI](#internships-machine-learning--ai) (67)
 - [Internships: Data Science, Analytics & Data Engineering](#internships-data-science-analytics--data-engineering) (29)
-- [New Grad & Entry Level: Software Engineering](#new-grad--entry-level-software-engineering) (143)
+- [New Grad & Entry Level: Software Engineering](#new-grad--entry-level-software-engineering) (141)
 - [New Grad & Entry Level: Machine Learning & AI](#new-grad--entry-level-machine-learning--ai) (24)
-- [New Grad & Entry Level: Data Science, Analytics & Data Engineering](#new-grad--entry-level-data-science-analytics--data-engineering) (23)
+- [New Grad & Entry Level: Data Science, Analytics & Data Engineering](#new-grad--entry-level-data-science-analytics--data-engineering) (25)
 - [New Grad & Entry Level: Product Management](#new-grad--entry-level-product-management) (1)
 
 ## Internships: Software Engineering
 
 | Company | Role | Location | Posted | Apply & Tailor |
 |---|---|---|---|---|
+| **Western Digital** | Intern, Firmware Engineering | Petaling Jaya, Selangor, MY | 2026-12-16 | [Apply](https://resumax.ai/career-market/jobs/western-digital-intern-firmware-engineering-688f0243403ada73?src=github) |
+| **Intuitive** | Manufacturing Software Engineering Intern | Sunnyvale, CA, USA | 2026-12-16 | [Apply](https://resumax.ai/career-market/jobs/intuitive-manufacturing-software-engineering-intern-9c4a18f527ec9734?src=github) |
+| **Llnl** | National Security Engineering Division (NSED) Graduate Intern - Summer 2027 | Livermore, CA, USA | 2026-12-15 | [Apply](https://resumax.ai/career-market/jobs/llnl-national-security-engineering-division-nsed-graduate-intern-summer-2027-dbbeb082aa4a8b6d?src=github) |
+| **Llnl** | National Security Engineering Division (NSED) Undergraduate Intern - Summer 2027 | Livermore, CA, USA | 2026-12-15 | [Apply](https://resumax.ai/career-market/jobs/llnl-national-security-engineering-division-nsed-undergraduate-intern-summer-2027-f956d41f28bd1a2a?src=github) |
+| **Acumatica** | Intern Developer/ Stagiaire développeur | Montreal, QC, CA | 2026-12-15 | [Apply](https://resumax.ai/career-market/jobs/acumatica-intern-developer-stagiaire-d-veloppeur-b808d14a322f89de?src=github) |
 | **Infleqtion** | Summer 2027 Embedded Systems Intern - Distributed Online Decoders | Chicago, Illinois, United States (Remote) | 2026-12-15 | [Apply](https://resumax.ai/career-market/jobs/infleqtion-summer-2027-embedded-systems-intern-distributed-online-decoders-37b7c064ca65fbd1?src=github) |
 | **Infleqtion** | Summer 2027 Embedded Systems Intern - Hardware Acceleration for QEC | Chicago, Illinois, United States | 2026-12-15 | [Apply](https://resumax.ai/career-market/jobs/infleqtion-summer-2027-embedded-systems-intern-hardware-acceleration-for-qec-f3907b47324aa096?src=github) |
 | **Infleqtion** | Summer 2027 Embedded Systems Intern - Time-Sensitive Networks | Chicago, Illinois, United States | 2026-12-15 | [Apply](https://resumax.ai/career-market/jobs/infleqtion-summer-2027-embedded-systems-intern-time-sensitive-networks-a602e4b76c1bb175?src=github) |
 | **Infleqtion** | Summer 2027 Software Engineering Intern | Boulder, Colorado, United States | 2026-12-15 | [Apply](https://resumax.ai/career-market/jobs/infleqtion-summer-2027-software-engineering-intern-57021fecd4e7b1c5?src=github) |
 | **Infleqtion** | Summer 2027 Software Engineering Intern | Madison, Wisconsin, United States | 2026-12-15 | [Apply](https://resumax.ai/career-market/jobs/infleqtion-summer-2027-software-engineering-intern-de1b7476645fbd27?src=github) |
+| **RAVE Aerospace LLC** | Intern - Manufacturing Software Engineering | Brea, California, United States | 2026-12-15 | [Apply](https://resumax.ai/career-market/jobs/rave-aerospace-llc-intern-manufacturing-software-engineering-ec836e3289ea3123?src=github) |
 | **Smiths Group** | Customer Reliability Engineer Intern (PT) | Corpus Christi, TX, USA | 2026-12-14 | [Apply](https://resumax.ai/career-market/jobs/smiths-group-customer-reliability-engineer-intern-pt-d5655f1c36984a9d?src=github) |
 | **Guardify** | Software Engineering Intern | Omaha, Nebraska, United States | 2026-12-14 | [Apply](https://resumax.ai/career-market/jobs/guardify-software-engineering-intern-ad27e7b4fced6058?src=github) |
 | **Bosch Group** | Praktikum Full Stack Entwicklung für Laserprototyp mit C#, XAML & Python | Stuttgart, BW, DE | 2026-12-14 | [Apply](https://resumax.ai/career-market/jobs/bosch-group-praktikum-full-stack-entwicklung-f-r-laserprototyp-mit-c-xaml-python-0b8c2eee70ca17c3?src=github) |
@@ -161,7 +167,6 @@
 | **Talos Trading** | Software Engineer Intern, RFQ | New York | 2026-10-29 | [Apply](https://resumax.ai/career-market/jobs/talos-trading-software-engineer-intern-rfq-4bfcd3353789bb3c?src=github) |
 | **Figma** | PhD Intern, Security Engineer (2027) | San Francisco, CA • New York, NY | 2026-10-29 | [Apply](https://resumax.ai/career-market/jobs/figma-phd-intern-security-engineer-2027-fb6b3744ade2ffc6?src=github) |
 | **SharkNinja** | Spring 2027: Product Design Engineering Co-op, Advanced Development (January to June) | Needham, MA, United States | 2026-10-28 | [Apply](https://resumax.ai/career-market/jobs/sharkninja-spring-2027-product-design-engineering-co-op-advanced-development-january-to-june-bc617af49d59eebf?src=github) |
-| **Intuitive** | Manufacturing Software Engineering Intern | Sunnyvale, CA, USA | 2026-10-28 | [Apply](https://resumax.ai/career-market/jobs/intuitive-manufacturing-software-engineering-intern-146ffb2496a46581?src=github) |
 | **Wabtec** | Wabtec Spring 2027 Software Engineering Co-Op (10-Week) | Schenectady, NY, USA | 2026-10-28 | [Apply](https://resumax.ai/career-market/jobs/wabtec-wabtec-spring-2027-software-engineering-co-op-10-week-968f8509517b66af?src=github) |
 | **Javelin Global Commodities** | Summer Intern: Software Engineering | London, England, United Kingdom | 2026-10-28 | [Apply](https://resumax.ai/career-market/jobs/javelin-global-commodities-summer-intern-software-engineering-f29f522691fe3c7b?src=github) |
 | **Mercor** | Research Engineer, Intern – Benchmarking | San Francisco | 2026-10-27 | [Apply](https://resumax.ai/career-market/jobs/mercor-research-engineer-intern-benchmarking-9b0695cf6020bf6e?src=github) |
@@ -181,7 +186,6 @@
 | **CommonAI C.I.C.** | Software Engineer (Summer 2027 Internship) | Cambridge, England, United Kingdom | 2026-10-20 | [Apply](https://resumax.ai/career-market/jobs/commonai-c-i-c-software-engineer-summer-2027-internship-79006090b5a93db0?src=github) |
 | **Palantir** | Software Engineer, Internship - Query Engines | London, United Kingdom | 2026-10-19 | [Apply](https://resumax.ai/career-market/jobs/palantir-software-engineer-internship-query-engines-27d6940a24a9b479?src=github) |
 | **Palantir** | Software Engineer, Internship - Query Engines | New York, NY | 2026-10-19 | [Apply](https://resumax.ai/career-market/jobs/palantir-software-engineer-internship-query-engines-9d1793cbf039435f?src=github) |
-| **Amplify** | Summer 2027: Software Engineering Intern | Remote - United States | 2026-10-19 | [Apply](https://resumax.ai/career-market/jobs/amplify-summer-2027-software-engineering-intern-95bc3cfb1d17280a?src=github) |
 | **Inversion** | Vehicle Software Engineer - Summer Internship 2027 | Playa Vista, California, United States | 2026-10-19 | [Apply](https://resumax.ai/career-market/jobs/inversion-vehicle-software-engineer-summer-internship-2027-754b7fd80649cae1?src=github) |
 | **Heron Power** | Intern, Firmware Engineering | Scotts Valley | 2026-10-19 | [Apply](https://resumax.ai/career-market/jobs/heron-power-intern-firmware-engineering-0d3038e37e159593?src=github) |
 
@@ -189,6 +193,10 @@
 
 | Company | Role | Location | Posted | Apply & Tailor |
 |---|---|---|---|---|
+| **AbbVie** | 2027 Bioinformatics Intern - Spatial Transcriptomics & LLM-based Spatial-Analysis (PhD) | South San Francisco, CA, USA | 2026-12-16 | [Apply](https://resumax.ai/career-market/jobs/abbvie-2027-bioinformatics-intern-spatial-transcriptomics-llm-based-spatial-analysis-phd-1ec3d2014be75f75?src=github) |
+| **Instacart** | Machine Learning Engineer, PhD Intern | United States - Remote | 2026-12-15 | [Apply](https://resumax.ai/career-market/jobs/instacart-machine-learning-engineer-phd-intern-bc69f0c732fbd4b4?src=github) |
+| **Instacart** | Machine Learning PhD Intern, Economics | United States - Remote | 2026-12-15 | [Apply](https://resumax.ai/career-market/jobs/instacart-machine-learning-phd-intern-economics-649ff67b4e9fde47?src=github) |
+| **Silnahealth.com** | Applied AI Engineer Intern | NYC | 2026-12-15 | [Apply](https://resumax.ai/career-market/jobs/silnahealth-com-applied-ai-engineer-intern-6e05e5e6f8771759?src=github) |
 | **Bosch Group** | Praktikum im Bereich IoT, Software & GenAI (w/m/div.) | München, BY, DE | 2026-12-15 | [Apply](https://resumax.ai/career-market/jobs/bosch-group-praktikum-im-bereich-iot-software-genai-w-m-div-4fecd876c8807801?src=github) |
 | **Bosch Group** | Internship IoT, Software & GenAI | München, BY, DE | 2026-12-15 | [Apply](https://resumax.ai/career-market/jobs/bosch-group-internship-iot-software-genai-e39058ac7e0e3401?src=github) |
 | **Mistral. AI** | Applied Scientist  (Internship) | San Francisco | 2026-12-14 | [Apply](https://resumax.ai/career-market/jobs/mistral-ai-applied-scientist-internship-f730019b91adac05?src=github) |
@@ -205,76 +213,51 @@
 | **Bosch Group** | AI for Embedded System Intern | Pittsburgh, PA, USA | 2026-12-07 | [Apply](https://resumax.ai/career-market/jobs/bosch-group-ai-for-embedded-system-intern-d59b477264e98ee2?src=github) |
 | **Pinterest** | Software Engineer Intern, AI Enablement (USA) | San Francisco, CA, US; Seattle, WA, USA | 2026-12-07 | [Apply](https://resumax.ai/career-market/jobs/pinterest-software-engineer-intern-ai-enablement-usa-e1c15b596bcf1321?src=github) |
 | **Sunday** | Robotics Systems Engineering Intern - Spring 2027 | Redwood City, CA | 2026-12-04 | [Apply](https://resumax.ai/career-market/jobs/sunday-robotics-systems-engineering-intern-spring-2027-b34bb3bb98006cdc?src=github) |
-| **Tri** | Robotics Intern, Research Transfer and Operations | Los Altos, CA | 2026-12-04 | [Apply](https://resumax.ai/career-market/jobs/tri-robotics-intern-research-transfer-and-operations-a1a2dd9561935720?src=github) |
 | **Solidigm** | AI Software Engineer Intern | Longmont, CO, USA | 2026-12-03 | [Apply](https://resumax.ai/career-market/jobs/solidigm-ai-software-engineer-intern-26bb6dd3ab5c53fc?src=github) |
-| **Tri** | Robotics Intern, Tactile Sensing | Cambridge, MA | 2026-12-03 | [Apply](https://resumax.ai/career-market/jobs/tri-robotics-intern-tactile-sensing-7d32204127f7d60a?src=github) |
 | **Huaweicanada** | Intern Researcher - Machine Learning | Montréal , Quebec, Canada | 2026-12-03 | [Apply](https://resumax.ai/career-market/jobs/huaweicanada-intern-researcher-machine-learning-a04ecd58c0838dc3?src=github) |
 | **Bosch Group** | AI Engineer Intern | Ho Chi Minh, VN | 2026-12-03 | [Apply](https://resumax.ai/career-market/jobs/bosch-group-ai-engineer-intern-413bed62e18a95a9?src=github) |
 | **AbbVie** | 2027 Biologics Analytical R&D Intern - Data Science (AI/ML) Applications | North Chicago, IL, USA | 2026-12-02 | [Apply](https://resumax.ai/career-market/jobs/abbvie-2027-biologics-analytical-r-d-intern-data-science-ai-ml-applications-3302af20cf9a65c0?src=github) |
 | **Skydio** | Autonomy Engineer Intern, Autonomy Infrastructure, Systems and Tools, 2027 (HQ) | San Mateo, California, United States | 2026-12-01 | [Apply](https://resumax.ai/career-market/jobs/skydio-autonomy-engineer-intern-autonomy-infrastructure-systems-and-tools-2027-hq-85df749390578eb9?src=github) |
 | **Woven By Toyota** | AI / ML Engineer, Digital Twin Platform (Internship) | Tokyo | 2026-12-01 | [Apply](https://resumax.ai/career-market/jobs/woven-by-toyota-ai-ml-engineer-digital-twin-platform-internship-39f4f10edf58ca28?src=github) |
 | **Solidigm** | AI Software Engineer Intern | San Jose, CA, USA | 2026-11-30 | [Apply](https://resumax.ai/career-market/jobs/solidigm-ai-software-engineer-intern-bb1dbcf8aa0ee078?src=github) |
-| **Tri** | Robotics Intern, Mobile Manipulation | Los Altos, CA | 2026-11-30 | [Apply](https://resumax.ai/career-market/jobs/tri-robotics-intern-mobile-manipulation-856931e1a11e5551?src=github) |
 | **Bosch Group** | Extracurricular Internship: Embedded Data Engineer Intern – AI & Computer Vision (f/m/div.) | Ovar, PT | 2026-11-30 | [Apply](https://resumax.ai/career-market/jobs/bosch-group-extracurricular-internship-embedded-data-engineer-intern-ai-computer-vision-f-m-div-5f7555977bcec8a5?src=github) |
-| **Mistral. AI** | Applied AI, Forward Deployed Machine Learning Engineer - (Internship) | Paris | 2026-11-24 | [Apply](https://resumax.ai/career-market/jobs/mistral-ai-applied-ai-forward-deployed-machine-learning-engineer-internship-9005b844c9d88ebe?src=github) |
 | **Mistral. AI** | AI Scientist - Agentic Engineering - AI4Engineering - (Internship, Masters or PhD) | Paris | 2026-11-24 | [Apply](https://resumax.ai/career-market/jobs/mistral-ai-ai-scientist-agentic-engineering-ai4engineering-internship-masters-or-phd-325f4ac377a33344?src=github) |
 | **Mistral. AI** | AI Scientist - Physics Models (Internship, Masters or Phd) | Paris | 2026-11-24 | [Apply](https://resumax.ai/career-market/jobs/mistral-ai-ai-scientist-physics-models-internship-masters-or-phd-02362e6912a27bfb?src=github) |
 | **Woven By Toyota** | Junior ML Platform Engineer, AD (Internship) | Tokyo | 2026-11-24 | [Apply](https://resumax.ai/career-market/jobs/woven-by-toyota-junior-ml-platform-engineer-ad-internship-b97857d538c9e29c?src=github) |
 | **Woven By Toyota** | Machine Learning Engineer, Perception (Internship) | Tokyo | 2026-11-24 | [Apply](https://resumax.ai/career-market/jobs/woven-by-toyota-machine-learning-engineer-perception-internship-02d2f8ba7fe17c3d?src=github) |
 | **Woven By Toyota** | Applied Machine Learning Engineer (Internship) | Tokyo | 2026-11-24 | [Apply](https://resumax.ai/career-market/jobs/woven-by-toyota-applied-machine-learning-engineer-internship-aca9a7304de499d6?src=github) |
-| **Tri** | Robotics Intern, UX Design | Los Altos, CA | 2026-11-20 | [Apply](https://resumax.ai/career-market/jobs/tri-robotics-intern-ux-design-19d92380b42ecef6?src=github) |
 | **Lucid Motors** | Intern, AI/ML, Vehicle Infotainment, Summer 2027 | Newark, CA | 2026-11-20 | [Apply](https://resumax.ai/career-market/jobs/lucid-motors-intern-ai-ml-vehicle-infotainment-summer-2027-ccefc07bd94a81b8?src=github) |
 | **LinkedIn** | AI/ML Engineer Intern, Master's - Summer 2027 (Mountain View, CA) | Mountain View, CA, USA | 2026-11-20 | [Apply](https://resumax.ai/career-market/jobs/linkedin-ai-ml-engineer-intern-master-s-summer-2027-mountain-view-ca-ed914797abb8f2ae?src=github) |
 | **LinkedIn** | AI/ML Engineer Intern – Generative AI, PhD – Summer 2027 (Mountain View, CA) | Mountain View, CA, USA | 2026-11-20 | [Apply](https://resumax.ai/career-market/jobs/linkedin-ai-ml-engineer-intern-generative-ai-phd-summer-2027-mountain-view-ca-dc762410b8c0a38f?src=github) |
 | **LinkedIn** | AI/ML Engineer Intern – Search and Recommender Systems, PhD – Summer 2027 (Mountain View, CA) | Mountain View, CA, USA | 2026-11-20 | [Apply](https://resumax.ai/career-market/jobs/linkedin-ai-ml-engineer-intern-search-and-recommender-systems-phd-summer-2027-mountain-view-ca-41271ee5944d5177?src=github) |
-| **Tri** | Robotics Intern, Generalist Robot Learning (GRL) | Los Altos, CA | 2026-11-18 | [Apply](https://resumax.ai/career-market/jobs/tri-robotics-intern-generalist-robot-learning-grl-504001592fe322be?src=github) |
 | **Cirrus** | 2027 Internship - Software Engineer (AI/ML) | Austin, Texas | 2026-11-18 | [Apply](https://resumax.ai/career-market/jobs/cirrus-2027-internship-software-engineer-ai-ml-dac1953b3f568c36?src=github) |
-| **Tri** | Robotics Intern, Program Management and Operations | Cambridge, MA | 2026-11-18 | [Apply](https://resumax.ai/career-market/jobs/tri-robotics-intern-prototyping-and-robotics-operations-c78d409596126c20?src=github) |
 | **Anduril Industries** | 2027 Machine Learning Engineer Intern | Santa Ana, California, United States | 2026-11-17 | [Apply](https://resumax.ai/career-market/jobs/anduril-industries-2027-machine-learning-engineer-intern-c5e474676c943d15?src=github) |
-| **Tri** | Robotics Intern, Agentic Robotics | Cambridge, MA | 2026-11-17 | [Apply](https://resumax.ai/career-market/jobs/tri-robotics-intern-agentic-robotics-2e5c0755bd73720e?src=github) |
-| **Tri** | Robotics Intern, World Models, Multimodal Sensing | Cambridge, MA | 2026-11-16 | [Apply](https://resumax.ai/career-market/jobs/tri-robotics-intern-world-models-multimodal-sensing-faaecda2b2da36f4?src=github) |
-| **Tri** | Robotics Intern, Spatial Intelligence for Robotics | Cambridge, MA | 2026-11-16 | [Apply](https://resumax.ai/career-market/jobs/tri-research-intern-spatial-intelligence-for-robotics-5714510ca8f6b4e5?src=github) |
-| **Tri** | Robotics Intern, Continual Adaptation for Robotics | Cambridge, MA | 2026-11-13 | [Apply](https://resumax.ai/career-market/jobs/tri-research-intern-continual-adaptation-for-robotics-cd2a4de4566b1c14?src=github) |
 | **Bosch Group** | Working student Deep Learning & Data Science | Cluj-Napoca, CJ, RO | 2026-11-13 | [Apply](https://resumax.ai/career-market/jobs/bosch-group-working-student-deep-learning-data-science-767a0d0f1db2f530?src=github) |
-| **Tri** | Robotics Intern, Prototyping and Research Operations | Cambridge, MA | 2026-11-12 | [Apply](https://resumax.ai/career-market/jobs/tri-robotics-intern-prototyping-and-research-operations-323fb8ea0f0b73c2?src=github) |
 | **Sopra Steria** | Werkstudent GenAI & Agentic AI (m/w/d) | Köln, Frankfurt am Main, DE | 2026-11-12 | [Apply](https://resumax.ai/career-market/jobs/sopra-steria-werkstudent-genai-agentic-ai-m-w-d-65f412b5f4264b4a?src=github) |
 | **Bask Health** | AI Engineering Intern | Spain (Remote) | 2026-11-12 | [Apply](https://resumax.ai/career-market/jobs/bask-health-ai-engineering-intern-85c496b949640463?src=github) |
 | **Bask Health** | Machine Learning Engineering Intern | Egypt (Remote) | 2026-11-12 | [Apply](https://resumax.ai/career-market/jobs/bask-health-machine-learning-engineering-intern-310d1ef3d92aeaa9?src=github) |
-| **Tri** | Automated Driving Advanced Development Intern, Machine Learning Research | Los Altos, CA | 2026-11-11 | [Apply](https://resumax.ai/career-market/jobs/tri-automated-driving-advanced-development-intern-machine-learning-research-97ff270e3b85749b?src=github) |
 | **Addepar** | AI Engineering Intern - Summer 2027 | New York, NY | 2026-11-10 | [Apply](https://resumax.ai/career-market/jobs/addepar-ai-engineering-intern-summer-2027-f5727ba53cb88884?src=github) |
-| **Tri** | Automated Driving Advanced Development Intern, ML Research | Los Altos, CA | 2026-11-09 | [Apply](https://resumax.ai/career-market/jobs/tri-automated-driving-advanced-development-intern-machine-learning-research-902b2d0c37753cec?src=github) |
 | **Lila Sciences** | Co-op, Software, Applied AI Platform Engineer | San Francisco, CA USA | 2026-11-09 | [Apply](https://resumax.ai/career-market/jobs/lila-sciences-co-op-software-applied-ai-platform-engineer-4c728c704c6ea1f6?src=github) |
-| **Tri** | Robotics Intern, Teleoperation and Spatial Computing | Cambridge, MA | 2026-11-09 | [Apply](https://resumax.ai/career-market/jobs/tri-robotics-intern-teleoperation-and-spatial-computing-4561295d41629ef3?src=github) |
 | **Zoox** | AI Engineering Intern, Operational Safety [Summer 2027] | Foster City, CA | 2026-11-07 | [Apply](https://resumax.ai/career-market/jobs/zoox-ai-engineering-intern-operational-safety-summer-2027-477325bb6dbb1e9c?src=github) |
 | **Parspec** | Applied AI Engineer Intern | Hybrid - San Mateo, California | 2026-11-06 | [Apply](https://resumax.ai/career-market/jobs/parspec-applied-ai-engineer-intern-4c9d946f00306e03?src=github) |
 | **Mistral. AI** | AI Scientist - (Internship, Masters or Phd) | Paris (Remote) | 2026-11-06 | [Apply](https://resumax.ai/career-market/jobs/mistral-ai-ai-scientist-internship-masters-or-phd-320f95771d3f89d4?src=github) |
-| **Tri** | Robotics Intern, World Action Models for Robot Policy | Cambridge, MA | 2026-11-06 | [Apply](https://resumax.ai/career-market/jobs/tri-robotics-intern-world-action-models-for-robot-policy-7c7eedfe5bbf0fc8?src=github) |
 | **Match Group** | Machine Learning Engineer Intern | Palo Alto, California | 2026-11-06 | [Apply](https://resumax.ai/career-market/jobs/matchgroup-machine-learning-engineer-intern-763a415b65039d8f?src=github) |
 | **Palantir** | Software Engineer, Internship - Sovereign AI Systems | London, United Kingdom | 2026-11-05 | [Apply](https://resumax.ai/career-market/jobs/palantir-software-engineer-internship-sovereign-ai-systems-10e9d8d0316ea449?src=github) |
 | **Palantir** | Software Engineer, Internship - Sovereign AI Systems | New York, NY | 2026-11-05 | [Apply](https://resumax.ai/career-market/jobs/palantir-software-engineer-internship-sovereign-ai-systems-b13acb6c062dd351?src=github) |
 | **Bosch Group** | AI & Cloud Engineering Intern | Sofia, Bosch Digital, Sofia City Province, BG | 2026-11-05 | [Apply](https://resumax.ai/career-market/jobs/bosch-group-ai-cloud-engineering-intern-ff0d7df84da37e90?src=github) |
-| **Tri** | Robotics Intern, Manipulation | Los Altos, CA | 2026-11-04 | [Apply](https://resumax.ai/career-market/jobs/tri-robotics-research-intern-manipulation-138e6b0b4eaef489?src=github) |
-| **Tri** | Automated Driving Advanced Development Intern, Machine Learning Research (Explainable AI) | Los Altos, CA | 2026-11-04 | [Apply](https://resumax.ai/career-market/jobs/tri-automated-driving-advanced-development-intern-machine-learning-research-7ac894fe56cabb61?src=github) |
 | **RoboForce** | Machine Learning Engineer Intern, AI & Robotics | Milpitas, CA | 2026-11-03 | [Apply](https://resumax.ai/career-market/jobs/roboforce-machine-learning-engineer-intern-ai-robotics-a6ccc05effeff9cc?src=github) |
 | **Huaweicanada** | Intern Researcher- Computer Vision | Markham, Ontario, Canada | 2026-11-03 | [Apply](https://resumax.ai/career-market/jobs/huaweicanada-intern-researcher-computer-vision-35c2a899485467cb?src=github) |
 | **Bosch Group** | [Internship Program Q1 2027] AI Engineer Intern | Ho Chi Minh, VN | 2026-11-03 | [Apply](https://resumax.ai/career-market/jobs/bosch-group-internship-program-q1-2027-ai-engineer-intern-f2190b39a67123ba?src=github) |
 | **Wellmark, Inc.** | Software Engineer Internship – AI Platform Team | Des Moines, IA, USA | 2026-11-02 | [Apply](https://resumax.ai/career-market/jobs/wellmark-inc-software-engineer-internship-ai-platform-team-6f36025cba6c7855?src=github) |
 | **Zoox** | PhD Software Engineer Intern, Autonomy Software [Summer 2027] | Foster City, CA | 2026-10-30 | [Apply](https://resumax.ai/career-market/jobs/zoox-software-engineer-intern-autonomy-software-summer-2027-0d6e0d61afc7f5da?src=github) |
-| **Tri** | Accelerated Science Intern, Machine Learning/Agentic AI | Cambridge, MA | 2026-10-30 | [Apply](https://resumax.ai/career-market/jobs/tri-machine-learning-agentic-ai-intern-e34c01cfe521428f?src=github) |
 | **Stripe** | PhD Machine Learning Engineer, Intern | San Francisco, New York City, Seattle | 2026-10-30 | [Apply](https://resumax.ai/career-market/jobs/stripe-phd-machine-learning-engineer-intern-4880cda0e310eab1?src=github) |
 | **Stripe** | Master's Machine Learning Engineer, Intern | San Francisco, New York City, Seattle | 2026-10-30 | [Apply](https://resumax.ai/career-market/jobs/stripe-master-s-machine-learning-engineer-intern-865a90d81a045405?src=github) |
 | **Stripe** | PhD Machine Learning Engineer, Intern | Toronto | 2026-10-30 | [Apply](https://resumax.ai/career-market/jobs/stripe-phd-machine-learning-engineer-intern-1cc5ee7d4a409de8?src=github) |
 | **Stripe** | Master's Machine Learning Engineer, Intern | Toronto | 2026-10-30 | [Apply](https://resumax.ai/career-market/jobs/stripe-master-s-machine-learning-engineer-intern-ee582991a39274fd?src=github) |
 | **Bosch Group** | Extracurricular Internship – DevOps & GenAI Engineer for Quality (f/m/div.) | Braga, Braga, PT | 2026-10-30 | [Apply](https://resumax.ai/career-market/jobs/bosch-group-extracurricular-internship-devops-genai-engineer-for-quality-f-m-div-7a2188d9cd17b2c3?src=github) |
-| **Tri** | Robotics Intern, Human-Machine Interaction Research | Los Altos, CA | 2026-10-29 | [Apply](https://resumax.ai/career-market/jobs/tri-robotics-intern-human-machine-interaction-research-8344f96357bbf528?src=github) |
 | **Saviynt** | Research Scientist Intern - PhD | Milpitas, California | 2026-10-27 | [Apply](https://resumax.ai/career-market/jobs/saviynt-research-scientist-intern-phd-ca9aa6be3d447106?src=github) |
-| **Tri** | Robotics Intern, Trustworthy Learning under Uncertainty | Los Altos, CA | 2026-10-26 | [Apply](https://resumax.ai/career-market/jobs/tri-robotics-intern-trustworthy-learning-under-uncertainty-5394c672b8f1561e?src=github) |
-| **Tri** | Robotics Intern, World Foundation Models | Los Altos, CA | 2026-10-26 | [Apply](https://resumax.ai/career-market/jobs/tri-robotics-intern-world-foundation-models-829e3393eaa34a5a?src=github) |
-| **Tri** | Robotics Intern, Post-Training and Continual Learning | Los Altos, CA | 2026-10-26 | [Apply](https://resumax.ai/career-market/jobs/tri-robotics-intern-post-training-and-continual-learning-46987af6fe5e7856?src=github) |
 | **Skydio** | Autonomy Engineer Intern, Simulation & Robotics, 2027 (Zurich) | Zurich, Switzerland | 2026-10-26 | [Apply](https://resumax.ai/career-market/jobs/skydio-autonomy-engineer-intern-simulation-robotics-2027-zurich-100ee2defba74ad9?src=github) |
 | **Skydio** | PhD Autonomy Engineer Intern - Deep Learning / Computer Vision, 2027 | San Mateo, California, United States | 2026-10-25 | [Apply](https://resumax.ai/career-market/jobs/skydio-phd-autonomy-engineer-intern-deep-learning-computer-vision-2027-61fd4388c8fc65ac?src=github) |
-| **Tri** | Robotics Intern, Human Aware Interactions and Learning | Cambridge, MA | 2026-10-22 | [Apply](https://resumax.ai/career-market/jobs/tri-robotics-intern-human-aware-interactions-and-learning-ebc4d6694a6adbf8?src=github) |
-| **Amplify** | Summer 2027: AI Scientist Intern | Remote - United States | 2026-10-19 | [Apply](https://resumax.ai/career-market/jobs/amplify-summer-2027-ai-scientist-intern-be41b40af2e0eb72?src=github) |
 | **The Allen Institute for Artificial Intelligence** | Research Internship, Robotics | Seattle, WA | 2026-10-19 | [Apply](https://resumax.ai/career-market/jobs/the-allen-institute-for-artificial-intelligence-research-internship-robotics-e36dd3376eb2545e?src=github) |
 | **Experian** | AI Developer Intern | Cyberjaya, Selangor, MY | 2026-10-19 | [Apply](https://resumax.ai/career-market/jobs/experian-ai-developer-intern-4eef8fa4f4d9c7c1?src=github) |
 
@@ -300,7 +283,6 @@
 | **Addepar** | Data Engineering Intern - Summer 2027 | New York, NY | 2026-11-10 | [Apply](https://resumax.ai/career-market/jobs/addepar-data-engineering-intern-summer-2027-e64c2770b523085f?src=github) |
 | **Bosch Group** | Extracurricular Internship: Data Engineering - Cloud Platform (f/m/div.) | Aveiro, PT | 2026-11-09 | [Apply](https://resumax.ai/career-market/jobs/bosch-group-extracurricular-internship-data-engineering-cloud-platform-f-m-div-3a0fb272a5a156e8?src=github) |
 | **Zoox** | Data Science Intern [Summer 2027] | Foster City, CA | 2026-11-06 | [Apply](https://resumax.ai/career-market/jobs/zoox-data-science-intern-summer-2027-00e1f3e6eac51105?src=github) |
-| **Bosch Group** | Motorsport Software and Data Analytics Graduate Intern | Farmington Hills, MI, USA | 2026-11-06 | [Apply](https://resumax.ai/career-market/jobs/bosch-group-motorsport-software-and-data-analytics-graduate-intern-483cc441a1bea8b7?src=github) |
 | **Match Group** | Data Science Internship | Ghent, Belgium | 2026-11-06 | [Apply](https://resumax.ai/career-market/jobs/matchgroup-data-science-internship-9304392b8888adf0?src=github) |
 | **Agoda** | [Cooperative Internship 2027] Data Platform Intern, Devops | Bangkok based | 2026-11-06 | [Apply](https://resumax.ai/career-market/jobs/agoda-cooperative-internship-2027-data-platform-intern-devops-6035867ea32ebdb5?src=github) |
 | **Agoda** | [Summer Internship 2027] Data Platform Intern, Devops | Bangkok based | 2026-11-06 | [Apply](https://resumax.ai/career-market/jobs/agoda-summer-internship-2027-data-platform-intern-devops-f6b98741ff1f3097?src=github) |
@@ -311,12 +293,13 @@
 | **Stradaeducation** | Strada Education Foundation Internship: Clear Outcomes and Data Science Intern | Washington, DC | 2026-10-27 | [Apply](https://resumax.ai/career-market/jobs/stradaeducation-strada-education-foundation-internship-clear-outcomes-and-data-science-intern-a5a00370416da0da?src=github) |
 | **Bertelsmann-jobs** | Data Science Intern | New York, New York (NY), USA | 2026-10-23 | [Apply](https://resumax.ai/career-market/jobs/bertelsmann-jobs-data-science-intern-9fd77a4174cdf1d1?src=github) |
 | **Analytic Partners** | Data Science Co-Op / January 2027 | New York, New York, United States | 2026-10-21 | [Apply](https://resumax.ai/career-market/jobs/analyticpartners-data-science-co-op-january-2027-c14410d91fde3762?src=github) |
+| **Quest Analytics** | Data Engineer Intern - Summer 2027 | Overland Park, KS | 2026-10-20 | [Apply](https://resumax.ai/career-market/jobs/questanalytics-data-engineer-intern-summer-2027-d4f0f972f48f593f?src=github) |
 
 ## New Grad & Entry Level: Software Engineering
 
 | Company | Role | Location | Posted | Apply & Tailor |
 |---|---|---|---|---|
-| **Triple Point** | Junior Developer | London, England | 2026-12-15 | [Apply](https://resumax.ai/career-market/jobs/triple-point-junior-developer-50762d4fc4076401?src=github) |
+| **DMC Engineering** | Entry Level Software Engineer (Texas A&M Spring 2027) | Chicago (Headquarters); Seattle | 2026-12-15 | [Apply](https://resumax.ai/career-market/jobs/dmc-engineering-entry-level-software-engineer-24dc15eb9144d330?src=github) |
 | **Indra Group UK & Ireland** | Junior .NET Software Engineer | Reading, England, United Kingdom | 2026-12-15 | [Apply](https://resumax.ai/career-market/jobs/indra-group-uk-ireland-junior-net-software-engineer-9fefb296e6bc5282?src=github) |
 | **Quince** | Associate Color Developer - Home | United States | 2026-12-14 | [Apply](https://resumax.ai/career-market/jobs/quince-associate-color-developer-home-94e3a024d20faff3?src=github) |
 | **Keenfinity** | Associate Firmware Engineer | Fairport, NY, USA | 2026-12-14 | [Apply](https://resumax.ai/career-market/jobs/keenfinity-associate-firmware-engineer-4aa92f83ff3c973b?src=github) |
@@ -382,7 +365,6 @@
 | **Veeva** | Associate Software Engineer - 2027 Start Dates | North Carolina - Raleigh | 2026-11-24 | [Apply](https://resumax.ai/career-market/jobs/veeva-associate-software-engineer-2027-start-dates-3463806e6d28490d?src=github) |
 | **Relativity Space** | New Grad 2027 - Mission Reliability Engineer I | Long Beach, California, United States | 2026-11-24 | [Apply](https://resumax.ai/career-market/jobs/relativity-space-new-grad-2027-mission-reliability-engineer-i-805419fab337a4c5?src=github) |
 | **Relativity Space** | New Grad 2027 - GNC Mission Design Engineer I | Long Beach, California, United States | 2026-11-24 | [Apply](https://resumax.ai/career-market/jobs/relativity-space-new-grad-2027-gnc-mission-design-engineer-i-26fd59837292a486?src=github) |
-| **General Dynamics Missions System International** | Junior – Intermediate Embedded Software Developer | Calgary, AB, CA | 2026-11-24 | [Apply](https://resumax.ai/career-market/jobs/general-dynamics-missions-system-international-junior-intermediate-embedded-software-developer-e1878dc0ad4061b6?src=github) |
 | **Datalabusa** | Production Programmer - Entry Level SQL Developer | Germantown, MD | 2026-11-24 | [Apply](https://resumax.ai/career-market/jobs/datalabusa-production-programmer-entry-level-sql-developer-f531d6efdaaf3c23?src=github) |
 | **General Matter** | Design Reliability Engineer (New Grad) | Los Angeles, CA | 2026-11-23 | [Apply](https://resumax.ai/career-market/jobs/general-matter-design-reliability-engineer-new-grad-47b7c29f779f6642?src=github) |
 | **Prolucid Technologies** | Junior Software Engineer/Developer | Mississauga, Ontario, Canada | 2026-11-23 | [Apply](https://resumax.ai/career-market/jobs/prolucid-technologies-junior-software-engineer-developer-1a9fcf8b23c9468a?src=github) |
@@ -450,7 +432,6 @@
 | **Bask Health** | Junior Front-End Software Engineer | Cairo, Cairo Governorate, Egypt (Remote) | 2026-10-27 | [Apply](https://resumax.ai/career-market/jobs/bask-health-junior-front-end-software-engineer-06ace067b6fc3f81?src=github) |
 | **Harbinger Motors** | Associate Design Engineer, LV Devices | Garden Grove, CA | 2026-10-26 | [Apply](https://resumax.ai/career-market/jobs/harbinger-motors-associate-design-release-engineer-low-voltage-03bad67231796ac2?src=github) |
 | **Egis Group** | Water Supply & Sanitation Design Engineer - Junior | Palakkad, KL, IN | 2026-10-26 | [Apply](https://resumax.ai/career-market/jobs/egis-group-water-supply-sanitation-design-engineer-junior-8f9abe21d1b12304?src=github) |
-| **Databricks** | Associate Forward Deployed Engineer | Mountain View, California; San Francisco, California | 2026-10-23 | [Apply](https://resumax.ai/career-market/jobs/databricks-associate-forward-deployed-engineer-6e51e96aeb59477c?src=github) |
 | **Stripe** | Software Engineer, New Grad | Taiwan | 2026-10-23 | [Apply](https://resumax.ai/career-market/jobs/stripe-software-engineer-new-grad-1376aea3f588e76f?src=github) |
 | **Palantir** | Forward Deployed Software Engineer, New Grad - Warp Speed | New York, NY | 2026-10-22 | [Apply](https://resumax.ai/career-market/jobs/palantir-forward-deployed-software-engineer-new-grad-warp-speed-f9d3eea1b90d6e64?src=github) |
 | **Rokt** | Junior Software Engineer - Rokt Residency | New York, New York, United States | 2026-10-22 | [Apply](https://resumax.ai/career-market/jobs/rokt-junior-software-engineer-rokt-residency-880977cfc3120873?src=github) |
@@ -493,7 +474,9 @@
 
 | Company | Role | Location | Posted | Apply & Tailor |
 |---|---|---|---|---|
+| **Cow Dao** | Junior Software/Data Engineer | Remote | 2026-12-15 | [Apply](https://resumax.ai/career-market/jobs/cow-dao-software-data-engineer-eea6dbd8ad72b6bf?src=github) |
 | **Sgs** | Data Analyst / Data Entry (experience in Database software is advantage) | Muntinlupa, NCR, PH | 2026-12-15 | [Apply](https://resumax.ai/career-market/jobs/sgs-data-analyst-data-entry-experience-in-database-software-is-advantage-7fbd6d7a53ebe13a?src=github) |
+| **EUROPEAN DYNAMICS** | Junior Business Analyst/Software Tester fluent in French | Crete, Greece (Remote) | 2026-12-15 | [Apply](https://resumax.ai/career-market/jobs/european-dynamics-junior-business-analyst-software-tester-fluent-in-french-7b9d315295001b88?src=github) |
 | **mthree Recruiting Portal** | Junior Production Support/SRE Analyst | Halifax, Nova Scotia, Canada; Toronto, Ontario, Canada | 2026-12-14 | [Apply](https://resumax.ai/career-market/jobs/mthree-recruiting-portal-junior-production-support-sre-analyst-e9954fb3660df010?src=github) |
 | **iCapital** | Analytics Engineer - Associate | Salt Lake City, Utah, United States | 2026-12-14 | [Apply](https://resumax.ai/career-market/jobs/icapital-analytics-engineer-associate-6ba9cb40b8e2a840?src=github) |
 | **Aecom** | Graduate Data Scientist إماراتيين (خلاصة القيد) | Dubai, UAE, AE | 2026-12-14 | [Apply](https://resumax.ai/career-market/jobs/aecom-graduate-data-scientist-237c88290695d925?src=github) |
