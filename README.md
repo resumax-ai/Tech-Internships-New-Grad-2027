@@ -1,11 +1,11 @@
 # Tech Internships & New Grad Jobs (2026-2027)
 
-**478 open roles** for students and new grads in software engineering, machine learning & AI, data and product management. Updated automatically every day (last update: **2026-12-18 UTC**).
+**470 open roles** for students and new grads in software engineering, machine learning & AI, data and product management. Updated automatically every day (last update: **2026-12-19 UTC**).
 
 > **Score & tailor your resume for any role below with [ResuMax AI](https://resumax.ai/?src=github)** — free ATS check, then a version tailored to the job in one click.
 
-- Internships: **292**
-- New grad / entry level: **186**
+- Internships: **286**
+- New grad / entry level: **184**
 - Only roles posted in the last 60 days and checked open by the source in the last few days.
 - Every link opens the role on ResuMax with the original company posting and a one-click resume tailor.
 
@@ -13,10 +13,10 @@
 
 ## Contents
 
-- [Internships: Software Engineering](#internships-software-engineering) (168)
-- [Internships: Machine Learning & AI](#internships-machine-learning--ai) (97)
+- [Internships: Software Engineering](#internships-software-engineering) (164)
+- [Internships: Machine Learning & AI](#internships-machine-learning--ai) (95)
 - [Internships: Data Science, Analytics & Data Engineering](#internships-data-science-analytics--data-engineering) (27)
-- [New Grad & Entry Level: Software Engineering](#new-grad--entry-level-software-engineering) (137)
+- [New Grad & Entry Level: Software Engineering](#new-grad--entry-level-software-engineering) (135)
 - [New Grad & Entry Level: Machine Learning & AI](#new-grad--entry-level-machine-learning--ai) (24)
 - [New Grad & Entry Level: Data Science, Analytics & Data Engineering](#new-grad--entry-level-data-science-analytics--data-engineering) (24)
 - [New Grad & Entry Level: Product Management](#new-grad--entry-level-product-management) (1)
@@ -189,10 +189,6 @@
 | **Skydio** | Mobile Software Engineer Intern - Summer 2027 | San Mateo, California, United States (Remote) | 2026-10-20 | [Apply](https://resumax.ai/career-market/jobs/skydio-mobile-software-engineer-intern-summer-2027-e190818e03bf79bf?src=github) |
 | **Humble Robotics** | Embedded Software Engineer, 2027 Internship | San Francisco | 2026-10-20 | [Apply](https://resumax.ai/career-market/jobs/humble-robotics-embedded-software-engineer-2027-internship-a7cfe6e5863dd399?src=github) |
 | **Sierra** | Software Engineer Intern, Agent (London 2027) | London | 2026-10-20 | [Apply](https://resumax.ai/career-market/jobs/sierra-software-engineer-intern-agent-london-2027-26684fdd58d238e5?src=github) |
-| **Palantir** | Software Engineer, Internship - Query Engines | London, United Kingdom | 2026-10-19 | [Apply](https://resumax.ai/career-market/jobs/palantir-software-engineer-internship-query-engines-27d6940a24a9b479?src=github) |
-| **Palantir** | Software Engineer, Internship - Query Engines | New York, NY | 2026-10-19 | [Apply](https://resumax.ai/career-market/jobs/palantir-software-engineer-internship-query-engines-9d1793cbf039435f?src=github) |
-| **Inversion** | Vehicle Software Engineer - Summer Internship 2027 | Playa Vista, California, United States | 2026-10-19 | [Apply](https://resumax.ai/career-market/jobs/inversion-vehicle-software-engineer-summer-internship-2027-754b7fd80649cae1?src=github) |
-| **Heron Power** | Intern, Firmware Engineering | Scotts Valley | 2026-10-19 | [Apply](https://resumax.ai/career-market/jobs/heron-power-intern-firmware-engineering-0d3038e37e159593?src=github) |
 
 ## Internships: Machine Learning & AI
 
@@ -293,8 +289,6 @@
 | **Skydio** | Autonomy Engineer Intern, Simulation & Robotics, 2027 (Zurich) | Zurich, Switzerland | 2026-10-26 | [Apply](https://resumax.ai/career-market/jobs/skydio-autonomy-engineer-intern-simulation-robotics-2027-zurich-100ee2defba74ad9?src=github) |
 | **Skydio** | PhD Autonomy Engineer Intern - Deep Learning / Computer Vision, 2027 | San Mateo, California, United States | 2026-10-25 | [Apply](https://resumax.ai/career-market/jobs/skydio-phd-autonomy-engineer-intern-deep-learning-computer-vision-2027-61fd4388c8fc65ac?src=github) |
 | **Tri** | Robotics Intern, Human Aware Interactions and Learning | Cambridge, MA | 2026-10-22 | [Apply](https://resumax.ai/career-market/jobs/tri-robotics-intern-human-aware-interactions-and-learning-ebc4d6694a6adbf8?src=github) |
-| **The Allen Institute for Artificial Intelligence** | Research Internship, Robotics | Seattle, WA | 2026-10-19 | [Apply](https://resumax.ai/career-market/jobs/the-allen-institute-for-artificial-intelligence-research-internship-robotics-e36dd3376eb2545e?src=github) |
-| **Experian** | AI Developer Intern | Cyberjaya, Selangor, MY | 2026-10-19 | [Apply](https://resumax.ai/career-market/jobs/experian-ai-developer-intern-4eef8fa4f4d9c7c1?src=github) |
 
 ## Internships: Data Science, Analytics & Data Engineering
 
@@ -467,8 +461,6 @@
 | **Rokt** | Junior Software Engineer - Rokt Residency | New York, New York, United States | 2026-10-22 | [Apply](https://resumax.ai/career-market/jobs/rokt-junior-software-engineer-rokt-residency-880977cfc3120873?src=github) |
 | **Galatea Associates** | Entry-Level Financial Software Consultant | Somerville, MA | 2026-10-21 | [Apply](https://resumax.ai/career-market/jobs/galatea-associates-entry-level-financial-software-consultant-41c1bf9b84c80f80?src=github) |
 | **Quora** | Full Stack Software Engineer, New Grad - Quora (Remote) | Remote - Multiple Locations | 2026-10-20 | [Apply](https://resumax.ai/career-market/jobs/quora-full-stack-software-engineer-new-grad-quora-remote-c194d68cdbeb7723?src=github) |
-| **Palantir** | Software Engineer, New Grad - Query Engines | London, United Kingdom | 2026-10-19 | [Apply](https://resumax.ai/career-market/jobs/palantir-software-engineer-new-grad-query-engines-54db9ed44d7b5b01?src=github) |
-| **Palantir** | Software Engineer, New Grad - Query Engines | New York, NY | 2026-10-19 | [Apply](https://resumax.ai/career-market/jobs/palantir-software-engineer-new-grad-query-engines-679f3dd9efcccc75?src=github) |
 
 ## New Grad & Entry Level: Machine Learning & AI
 
